@@ -10,7 +10,7 @@ db.sqlite3
 .env
 venv/
 env/
-
+git add .
 # VS Code
 .vscode/
 
